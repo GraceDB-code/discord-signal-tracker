@@ -1,5 +1,59 @@
 [
   {
+    "message_id": "1576302715917570290",
+    "server": "Yannic Kilcher",
+    "channel": "events",
+    "author": "Yannic Kilcher",
+    "author_id": "699606075023949884",
+    "username": "ykilcher",
+    "content": "@everyone <@&782362139087208478> \n**Paper Discussion 2026#43**\n\n<t:1795892400:F> until <t:1795899600:t>, <@699606075023949884>  will present `The Platonic Representation Hypothesis` in https://discord.com/channels/714501525455634453/1337720641528401930.\n\nEvent:\nhttps://discord.gg/y8WEY3bD?event=1576302479430385895\n\nIf you'd like to present a paper, send a direct message to <@178150411545346049>  with a link to the paper and availability information.\n\n**Paper:**\nhttps://arxiv.org/abs/2405.07987\n\n**Abstract:**\nWe argue that representations in AI models, particularly deep networks, are converging. First, we survey many examples of convergence in the literature: over time and across multiple domains, the ways by which different neural networks represent data are becoming more aligned. Next, we demonstrate convergence across data modalities: as vision models and language models get larger, they measure distance between datapoints in a more and more alike way. We hypothesize that this conver",
+    "keywords": [
+      "demo"
+    ],
+    "categories": [
+      "project_showcase"
+    ],
+    "is_high_priority": false,
+    "jump_url": "https://discord.com/channels/714501525455634453/780793106496880650/1576302715917570290",
+    "timestamp": "2026-11-28T18:24:13.763000+00:00",
+    "github": null,
+    "twitter": null,
+    "linkedin": null,
+    "website": null,
+    "bio": "",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
+    "message_id": "1576295692362719272",
+    "server": "Yannic Kilcher",
+    "channel": "general",
+    "author": "BluBb_mADe",
+    "author_id": "111252371778084864",
+    "username": "blubb_made",
+    "content": "to be fair, the thing isn't unusable. but you can see the cracks everywhere. and yea I agree you could really see a step change when astra was their internal prototype. but the confusion about constraints and one hand not knowing what the other is doing has been very visible throughout the entire process.",
+    "keywords": [
+      "prototype"
+    ],
+    "categories": [
+      "project_showcase"
+    ],
+    "is_high_priority": false,
+    "jump_url": "https://discord.com/channels/714501525455634453/986699377257119794/1576295692362719272",
+    "timestamp": "2026-11-28T17:56:19.217000+00:00",
+    "github": null,
+    "twitter": null,
+    "linkedin": null,
+    "website": null,
+    "bio": "",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
     "message_id": "1575544711865700468",
     "server": "MLOps (@chipro)",
     "channel": "events",
