@@ -1,5 +1,32 @@
 [
   {
+    "message_id": "1577478068992217149",
+    "server": "MLOps (@chipro)",
+    "channel": "introductions",
+    "author": "Hopkins",
+    "author_id": "667445979108081680",
+    "username": "hopkins_0325",
+    "content": "Hey everyone! \nI'm an LLM engineer working with Python, Go, and Rust. Most of my work revolves around training and fine-tuning LLMs, building RAG systems and AI agents, and finding ways to make models more useful in real world applications\nAlways happy to meet other people in the field, share what I've learned, and work on interesting projects together\nIf you're looking for an LLM developer or just curious about getting into this field, feel free to DM me",
+    "keywords": [
+      "fine-tuning"
+    ],
+    "categories": [
+      "ai_infrastructure"
+    ],
+    "is_high_priority": false,
+    "jump_url": "https://discord.com/channels/814557108065534033/815219607106224150/1577478068992217149",
+    "timestamp": "2026-12-02T00:14:39.773000+00:00",
+    "github": null,
+    "twitter": null,
+    "linkedin": null,
+    "website": null,
+    "bio": "my usual approach\n- understand the problem and requirements\n- design the system and choose the right LLM\n- build, test, and fine-tune\n- deploy and keep improving it\nextra: I enjoy taking evening walks and discovering new spots around my neighborhood",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
     "message_id": "1576302715917570290",
     "server": "Yannic Kilcher",
     "channel": "events",
