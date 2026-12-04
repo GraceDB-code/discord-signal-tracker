@@ -1,5 +1,32 @@
 [
   {
+    "message_id": "1578449664443818014",
+    "server": "MLOps (@chipro)",
+    "channel": "events",
+    "author": "Jovana",
+    "author_id": "918882690848133182",
+    "username": "jovana0450",
+    "content": "What Just Happened?! Observability for Large-Scale Systems and Agents\n📅 Tuesday, Dec 8 · Online (Zoom)\n\nAI makes software easier to build. Does it make it any easier to understand, test and run? We'll cover:\n• o11y for AI: how to see what your agents are actually doing, and what needs to change in today's o11y stack\n• AI for o11y: can agents investigate incidents and find root causes using production data?\n• Testing in the AI era: when code is cheap to write, who verifies it? Are tests enough, or do you need evals, traces and production feedback?\n\nSpeakers\n• Liz Fong-Jones, Technical Fellow, Honeycomb\n• Laurie Voss, Head of DevRel, Kaggle at Google DeepMind\n• Qian Li, Co-founder & CEO, DBOS\n\nSign up: https://luma.com/dbos-o11y",
+    "keywords": [
+      "co-founder"
+    ],
+    "categories": [
+      "founder_activity"
+    ],
+    "is_high_priority": true,
+    "jump_url": "https://discord.com/channels/814557108065534033/869270934773727272/1578449664443818014",
+    "timestamp": "2026-12-04T16:35:26.180000+00:00",
+    "github": null,
+    "twitter": null,
+    "linkedin": null,
+    "website": null,
+    "bio": "",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
     "message_id": "1577478068992217149",
     "server": "MLOps (@chipro)",
     "channel": "introductions",
