@@ -1,5 +1,32 @@
 [
   {
+    "message_id": "1579060098737639494",
+    "server": "MLOps (@chipro)",
+    "channel": "share-your-work",
+    "author": "jack the ripper",
+    "author_id": "891025947137028156",
+    "username": "jacktheripper0422",
+    "content": "Hey everyone I've been building distill, and v0.1.4 is out today (early alpha, MIT).\nhttps://github.com/Santhosraj/distill\n\nThe problem: agents (and new people) can't rely on an organization's knowledge, because it's spread across docs, Slack and GitHub, and much of it is stale or contradicts itself.\n\nWhat it does:\nReads your sources every few minutes, with secrets scrubbed at ingest.\nCurates overnight with a model you choose. Every claim must quote its source, and duplicates are merged.\nLets safe additions go live on their own. Anything that replaces or contradicts existing knowledge waits for a person.\nServes the result to agents over MCP: Claude Code (plugin), Codex, Cursor, claude.ai, or anything that speaks HTTP.\nLets agents report what's wrong or missing. They never edit knowledge themselves; the curator proposes the fix and a person approves it.\nKeeps knowledge as Markdown files in git, so it's diffable, portable and never overwritten silently.\nIt runs locally: Ollama or any Ope",
+    "keywords": [
+      "demo"
+    ],
+    "categories": [
+      "project_showcase"
+    ],
+    "is_high_priority": false,
+    "jump_url": "https://discord.com/channels/814557108065534033/885998868200828928/1579060098737639494",
+    "timestamp": "2026-12-06T09:01:05.057000+00:00",
+    "github": "https://github.com/Santhosraj/distill",
+    "twitter": null,
+    "linkedin": null,
+    "website": null,
+    "bio": "Down to 0%",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
     "message_id": "1578449664443818014",
     "server": "MLOps (@chipro)",
     "channel": "events",
