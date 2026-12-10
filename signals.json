@@ -1,5 +1,32 @@
 [
   {
+    "message_id": "1580561650941956136",
+    "server": "MLOps (@chipro)",
+    "channel": "share-your-work",
+    "author": "Nero",
+    "author_id": "748518962492342312",
+    "username": ".nero.0.0",
+    "content": "Hey everyone! We just published an open voice agent benchmark and thought folks here might find it useful.\n\nSetup: Grok Voice Think Fast 2.0, Gemini 3.8 Live and two cascaded agents (STT → LLM → TTS) made the same 50 simulated clinic booking calls, with background noise, accents, interruptions and a separate run over 8 kHz phone audio. Built on Sierra's τ-Voice.\n\nWhat stood out:\n• Task completion: Grok 76%, our cascade 68% (gap not significant), Gemini 38%\n• Speech-to-speech replied faster (1.2 s vs 1.8 s median), but the cascade was the cheapest per completed booking (~$0.10 vs $0.17 for Grok and $1.77 for Gemini)\n• Most failures weren't wrong bookings: every agent saved the right outcome on 44–49 of 50 calls. The gaps came from missed rules and disclosures\n\nFull results and method: https://www.destilabs.com/voice-agent-benchmark\n\nFair warning: we built one of the agents (Voxletic) and ran the test ourselves. The caveats are on the page. Happy to answer questions or hear how you'd tes",
+    "keywords": [
+      "we built"
+    ],
+    "categories": [
+      "founder_activity"
+    ],
+    "is_high_priority": true,
+    "jump_url": "https://discord.com/channels/814557108065534033/885998868200828928/1580561650941956136",
+    "timestamp": "2026-12-10T12:27:43+00:00",
+    "github": null,
+    "twitter": null,
+    "linkedin": null,
+    "website": null,
+    "bio": "",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
     "message_id": "1579060098737639494",
     "server": "MLOps (@chipro)",
     "channel": "share-your-work",
