@@ -1,5 +1,59 @@
 [
   {
+    "message_id": "1580686538444906709",
+    "server": "Yannic Kilcher",
+    "channel": "promotion",
+    "author": "reavatar",
+    "author_id": "880113379816120320",
+    "username": "reavatar",
+    "content": "We captured real-world data across 6 countries.\n1,000 hours of it are now on Hugging Face, free for research and commercial use.\nhttps://x.com/LeRobotHF/status/2131098760658690454",
+    "keywords": [
+      "lerobot"
+    ],
+    "categories": [
+      "robotics"
+    ],
+    "is_high_priority": true,
+    "jump_url": "https://discord.com/channels/714501525455634453/796137754508656641/1580686538444906709",
+    "timestamp": "2026-12-10T20:43:58.501000+00:00",
+    "github": null,
+    "twitter": "https://x.com/LeRobotHF/status/2131098760658690454",
+    "linkedin": null,
+    "website": null,
+    "bio": "Reality?",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
+    "message_id": "1580587027785584711",
+    "server": "MLOps (@chipro)",
+    "channel": "events",
+    "author": "Nero",
+    "author_id": "748518962492342312",
+    "username": ".nero.0.0",
+    "content": "Hey everyone! 👋\n\nNext Wednesday, **Dec 16 at 18:00 GMT**, we're hosting a free live session: **Agents in Production 003: Keep them cheap and running**\n\nIf you've got an agent live (or about to ship one), we'll cover:\n• where the spend actually goes, and how to cut it\n• using traces to track down latency\n• cost dashboards that answer stakeholder questions before they come up\n\n60 min on Zoom, live demos, open Q&A. We'll also review 5 attendees' agent setups and send back a short list of what's likely to break first.\n\nCome hang out 👉 <https://luma.com/muuskhmh?utm_source=discord>",
+    "keywords": [
+      "demo"
+    ],
+    "categories": [
+      "project_showcase"
+    ],
+    "is_high_priority": false,
+    "jump_url": "https://discord.com/channels/814557108065534033/869270934773727272/1580587027785584711",
+    "timestamp": "2026-12-10T14:08:33.311000+00:00",
+    "github": null,
+    "twitter": null,
+    "linkedin": null,
+    "website": null,
+    "bio": "",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
     "message_id": "1580561650941956136",
     "server": "MLOps (@chipro)",
     "channel": "share-your-work",
