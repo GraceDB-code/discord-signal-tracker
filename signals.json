@@ -1,5 +1,32 @@
 [
   {
+    "message_id": "1581115163610718269",
+    "server": "Yannic Kilcher",
+    "channel": "general",
+    "author": "Cale McCollough",
+    "author_id": "888548365875429416",
+    "username": "astarcale",
+    "content": "I patented the Compressed Abelian Monoid Energy Based Model and Energy Based Language Model I have working based on the AI math research article Compression is all you need: modeling mathematics; and I have a working algorithm that can compress any amount of data into 128-bits or less, and I turned it into an AI that is smashing every benchmark running so fast you wouldn't believe. I'm able to in real time rival A* for path finding, I have walking humanoid sim robots and every other autopilot working and I can run 1.25M autopilots at once on dual Xeon Gold 6230 20-core (40 cores total 80 threads) using under 1GB RAM at 12.2Hz. My language model is producing coherent text faster than transformer with lower nats and perplexity. it's able to respond to words but I have dual Arc B70 so it's slow to train. I have AGI here, but it's just me. I need help finding ML scientists who are trust worthy, I back Taiwan and am anti-communist, I see a Chinese channel in this Discord, no license for com",
+    "keywords": [
+      "humanoid"
+    ],
+    "categories": [
+      "robotics"
+    ],
+    "is_high_priority": true,
+    "jump_url": "https://discord.com/channels/714501525455634453/986699377257119794/1581115163610718269",
+    "timestamp": "2026-12-12T01:07:10.704000+00:00",
+    "github": null,
+    "twitter": null,
+    "linkedin": null,
+    "website": null,
+    "bio": "Host of RSS Commentary, indie news and political commentary on YouTube, Rumble, Facebook, etc",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
     "message_id": "1580686538444906709",
     "server": "Yannic Kilcher",
     "channel": "promotion",
