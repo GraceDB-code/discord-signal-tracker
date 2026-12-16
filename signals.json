@@ -1,5 +1,34 @@
 [
   {
+    "message_id": "1582579728949317642",
+    "server": "Yannic Kilcher",
+    "channel": "promotion",
+    "author": "Madpup",
+    "author_id": "1580316206441828526",
+    "username": "madpup0027",
+    "content": "Hi everyone,\n\nI'm a self-taught independent researcher developing alternative recurrent language model architectures under MadPup Research.\n\nMy two primary architectures, CVSD Alpha and Beta (Cue–Value–Sign–Delta), explore fixed-size associative memory through signed delta updates, cumulative retention, historical cues and prediction-error correction.\n\nI've recently completed a matched 20M-parameter, 500M-token comparison between my original unoptimised CVSD Alpha and a RoPE Transformer.\n\nThe Transformer achieved better conventional language modelling performance, while CVSD demonstrated some interesting long-context retention and associative recall characteristics. Now waiting for kaggle usage reset to further test a optimised version.\n\nI'm looking for experienced researchers, mathematicians and developers willing to examine the underlying mathematics, architectural novelty, experimental methodology and potential limitations.\n\nAs an independent researcher, I have very little to offer ",
+    "keywords": [
+      "cuda kernel",
+      "demo"
+    ],
+    "categories": [
+      "ai_infrastructure",
+      "project_showcase"
+    ],
+    "is_high_priority": false,
+    "jump_url": "https://discord.com/channels/714501525455634453/796137754508656641/1582579728949317642",
+    "timestamp": "2026-12-16T02:06:50.291000+00:00",
+    "github": null,
+    "twitter": null,
+    "linkedin": null,
+    "website": null,
+    "bio": "",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
     "message_id": "1582068675249315981",
     "server": "Yannic Kilcher",
     "channel": "promotion",
