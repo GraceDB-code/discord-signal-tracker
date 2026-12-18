@@ -1,5 +1,32 @@
 [
   {
+    "message_id": "1583527816660652137",
+    "server": "Yannic Kilcher",
+    "channel": "general",
+    "author": "ZickZack",
+    "author_id": "178150411545346049",
+    "username": "zickzack",
+    "content": "Some less direct results which I found interesting are\n- https://proceedings.mlr.press/v258/dziugaite25a.html which looks at student-teacher like problems which interestingly demonstrates polynomial data complexity in terms of required teacher size. This yields power-law scaling just like you get for LLM scaling laws (more generally, power law scaling appears to have very good theoretical support from first-principles, see my note here https://discord.com/channels/714501525455634453/986699377257119794/1561771360458641478)\n- Maybe interesting for you: https://arxiv.org/abs/2503.08231 discusses how PAC-Bayes bounds correspond to generalization in practice (-> it depends on prior design: Generally bounds fail because you do not match the prior you analyse to some implicit assumptions you made in e.g. network design, weight decay,....)",
+    "keywords": [
+      "demo"
+    ],
+    "categories": [
+      "project_showcase"
+    ],
+    "is_high_priority": false,
+    "jump_url": "https://discord.com/channels/714501525455634453/986699377257119794/1583527816660652137",
+    "timestamp": "2026-12-18T16:54:12.016000+00:00",
+    "github": null,
+    "twitter": null,
+    "linkedin": null,
+    "website": null,
+    "bio": "",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
     "message_id": "1582579728949317642",
     "server": "Yannic Kilcher",
     "channel": "promotion",
