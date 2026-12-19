@@ -1,5 +1,32 @@
 [
   {
+    "message_id": "1583919392910082172",
+    "server": "Yannic Kilcher",
+    "channel": "general",
+    "author": "Juahyori",
+    "author_id": "238573284604510210",
+    "username": "juahyori",
+    "content": "So...Yes and no. There's a lot of tradeoffs in local inference.\n\n🤔 \n\nI think if your question is \"can I talk with an LLM, have a seamless experience, in real-time, and get similar to what the frontier gives me using local models?\"\n\nThe answer is obviously no, there's a lot of things going on there. Particularly on cost-efficiency because frontier inference uses heavy batching they get more value out of even significantly more expensive hardware than you do in reality.\n\nBut if the question is: \"What tradeoffs can we tolerate in local to get better performance?\" and there are a lot of them.\n\nIf you can tolerate latency, things like layerwise batching become semi-viable, which lets you do a lot of concurrent contexts on very low VRAM. Also, there's things like ensembles, swarms, and the like which also help close the gap.\n\nOn top of that, there's also fine-tuning and training which heavily influences things. So...You can absolutely do continued pre-training on a small model in a dedicated",
+    "keywords": [
+      "fine-tuning"
+    ],
+    "categories": [
+      "ai_infrastructure"
+    ],
+    "is_high_priority": false,
+    "jump_url": "https://discord.com/channels/714501525455634453/986699377257119794/1583919392910082172",
+    "timestamp": "2026-12-19T18:50:11.069000+00:00",
+    "github": null,
+    "twitter": null,
+    "linkedin": null,
+    "website": null,
+    "bio": "",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
     "message_id": "1583700898641879181",
     "server": "Yannic Kilcher",
     "channel": "jobs-and-internships",
