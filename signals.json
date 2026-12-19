@@ -1,5 +1,34 @@
 [
   {
+    "message_id": "1583611154759029022",
+    "server": "Yannic Kilcher",
+    "channel": "general",
+    "author": "Cale McCollough",
+    "author_id": "888548365875429416",
+    "username": "astarcale",
+    "content": "Sorry, I've been cranking on the proof of concept vibe coded game to test the AI in, it's ready to do more Compressed Abelian Monoid (CAM) EBM autopilot tests, but I could use help designing them, and comparing to currently existing EBM. The CAM Energy Based Language Model results I'm comparing are based on short training runs on two Arc B70, I can only cite nats and perplexity being lower at short and long contexts at this stage, and I have no prefill step, it's a different math beast. The model is responding to STEM stuff that Nemotron recipes are teaching it, but you misspell something and it's nonsense. I'm at the stage where concept is proven, we need to train a large model, that is expensive, I'm boot strapping, so I'm doing the $10/mo unlimited Cloud Storage to bootstrap until I can license the CAM Coprocessor. My results showed I can fit more than petabytes int 128-bits, constant compression, error loss is constant. It's highly sensitive IP though and I'm solo so trying to buil",
+    "keywords": [
+      "proof of concept",
+      "training run"
+    ],
+    "categories": [
+      "project_showcase",
+      "ai_infrastructure"
+    ],
+    "is_high_priority": false,
+    "jump_url": "https://discord.com/channels/714501525455634453/986699377257119794/1583611154759029022",
+    "timestamp": "2026-12-18T22:25:21.367000+00:00",
+    "github": null,
+    "twitter": null,
+    "linkedin": null,
+    "website": null,
+    "bio": "Host of RSS Commentary, indie news and political commentary on YouTube, Rumble, Facebook, etc",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
     "message_id": "1583527816660652137",
     "server": "Yannic Kilcher",
     "channel": "general",
