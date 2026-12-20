@@ -1,5 +1,32 @@
 [
   {
+    "message_id": "1584198230911229963",
+    "server": "Yannic Kilcher",
+    "channel": "promotion",
+    "author": "Savitar",
+    "author_id": "729518402133033022",
+    "username": "itssavitar",
+    "content": "Hey hi, everyone 🫡\n\nI spent the weekend testing a simple hypothesis: if we fix the task x model architecture x hardware (RAG reranking on Apple M5 Pro, Metal 4), how much speedup is left over out-of-the-box stacks without losing performance?\n\nSo I built SpecInfer and tested it across 4 scenarios (B=1 latency, B=1..64 batching, 50k burst, 1M soak). Compared to PyTorch MPS, ModernBERT got ~6.8x faster, BGE-M3 ~4.7x, and Qwen3-0.6B ~5.2x, all with matching NDCG@10. Stock MPS still wins on BGE-M3 at B=1 (0.79x)\n\nDetailed write up: https://dvynsh.org/blog/metal4-rag-rerankers.html\n\ngh: https://github.com/divyanshugit/spec-infer",
+    "keywords": [
+      "i built"
+    ],
+    "categories": [
+      "founder_activity"
+    ],
+    "is_high_priority": true,
+    "jump_url": "https://discord.com/channels/714501525455634453/796137754508656641/1584198230911229963",
+    "timestamp": "2026-12-20T13:18:11.229000+00:00",
+    "github": "https://github.com/divyanshugit",
+    "twitter": null,
+    "linkedin": null,
+    "website": null,
+    "bio": "",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
     "message_id": "1583919392910082172",
     "server": "Yannic Kilcher",
     "channel": "general",
