@@ -1,5 +1,32 @@
 [
   {
+    "message_id": "1585015061422932168",
+    "server": "Yannic Kilcher",
+    "channel": "promotion",
+    "author": "Z",
+    "author_id": "669100633437241354",
+    "username": "znatural",
+    "content": "Hi all, warm holiday wishes to those of you celebrating! I'm delighted to share my first LessWrong post, Shared Value Bias, supported by a BlueDot rapid grant.\n\nWe know that fine-tuning a model on a narrow misaligned domain can make it broadly misaligned. So I asked: if I fine-tune an attitude towards some entities into a model, does it skew the verdict on a completely different task?\n\nI trained a LoRA on Qwen3-8B to dislike one entity and praise another (toy setting, I know), then gave it 500 unseen scenarios with balanced evidence, where it has to pick who's to blame: entity A | entity B | neutral. The training data starts showing up in its reasoning to justify the blame, and it increases as I scale the LoRA! At trained strength it's within noise, at 2x the blame tilt goes 1.1 pp => 15.4 pp. Instruction following also gets worse at that point, so take it with a grain of salt.\n\nCode, data and adapters are all linked in the post. Have a look whenever you get time, and please poke holes",
+    "keywords": [
+      "fine-tuning"
+    ],
+    "categories": [
+      "ai_infrastructure"
+    ],
+    "is_high_priority": false,
+    "jump_url": "https://discord.com/channels/714501525455634453/796137754508656641/1585015061422932168",
+    "timestamp": "2026-12-22T19:23:58.799000+00:00",
+    "github": null,
+    "twitter": null,
+    "linkedin": null,
+    "website": null,
+    "bio": "",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
     "message_id": "1584198230911229963",
     "server": "Yannic Kilcher",
     "channel": "promotion",
