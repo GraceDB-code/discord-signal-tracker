@@ -1,5 +1,32 @@
 [
   {
+    "message_id": "1585200540621602916",
+    "server": "Yannic Kilcher",
+    "channel": "general",
+    "author": "BinarySplit",
+    "author_id": "122845995045224450",
+    "username": "binarysplit",
+    "content": "I mean... OpenAI trained a model that is incredible at doing exactly what you tell it, but sucks at high-level decisions. Anthropic trained a model that does things its own way, even overruling your decisions if it wants to.\nOpenAI built Dots and made them available on the cheapest plan so that everyone can have a personal assistant. Anthropic releases [blog posts](https://www.anthropic.com/institute/scaling-agents) that all but equivocate agents and employees, and enterprise MCP configs that default to giving Claude access to employee emails & comms channels.",
+    "keywords": [
+      "i built"
+    ],
+    "categories": [
+      "founder_activity"
+    ],
+    "is_high_priority": true,
+    "jump_url": "https://discord.com/channels/714501525455634453/986699377257119794/1585200540621602916",
+    "timestamp": "2026-12-23T07:41:00.486000+00:00",
+    "github": null,
+    "twitter": null,
+    "linkedin": null,
+    "website": null,
+    "bio": "Agender-leaning. I play games for the plot. Can't stop learning: currently French, Japanese, AI, genetics.\nAKA Lachlan, Newtra.",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
     "message_id": "1585015061422932168",
     "server": "Yannic Kilcher",
     "channel": "promotion",
