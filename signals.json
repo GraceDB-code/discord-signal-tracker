@@ -1,5 +1,59 @@
 [
   {
+    "message_id": "1585649244906332285",
+    "server": "Yannic Kilcher",
+    "channel": "general",
+    "author": "mgostIH",
+    "author_id": "185084125265395712",
+    "username": "mgostih",
+    "content": "I'm not shilling shit they are literally demonic",
+    "keywords": [
+      "demo"
+    ],
+    "categories": [
+      "project_showcase"
+    ],
+    "is_high_priority": false,
+    "jump_url": "https://discord.com/channels/714501525455634453/986699377257119794/1585649244906332285",
+    "timestamp": "2026-12-24T13:23:59.924000+00:00",
+    "github": null,
+    "twitter": "https://x.com/mgostIH",
+    "linkedin": null,
+    "website": null,
+    "bio": "I'm in my Nanachi arc, Made in Abyss maxxing, a faputapilled bondrewdcel.𒁈",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
+    "message_id": "1585641517152735327",
+    "server": "Yannic Kilcher",
+    "channel": "general",
+    "author": "BinarySplit",
+    "author_id": "122845995045224450",
+    "username": "binarysplit",
+    "content": "You're kinda making shit up to shill for Anthropic here.\nI said \"probably took minutes to hours\" because I don't care enough to look up how complex that conjecture is. You only heard \"hours\".\nAnthropic never said how much compute time was spent, or how many conjectures they tested before they found the one that Model 7 could answer with no CoT. You claimed it must be seconds.\nI don't really care about compute costs or your doomerism. I do care about the limits and practicalities of the underlying methods though. Just because Anthropic have done one thing once with an internal model doesn't mean it's reliable enough to apply to the real world yet, or that other labs haven't done similar.\nGoogle has also been publishing about adaptive compute tokens since at least 2024. There's a reasonable chance they have similar internal prototypes. They just don't propagandize and oversell their unreleased products like Anthropic does.",
+    "keywords": [
+      "prototype"
+    ],
+    "categories": [
+      "project_showcase"
+    ],
+    "is_high_priority": false,
+    "jump_url": "https://discord.com/channels/714501525455634453/986699377257119794/1585641517152735327",
+    "timestamp": "2026-12-24T12:53:17.484000+00:00",
+    "github": null,
+    "twitter": null,
+    "linkedin": null,
+    "website": null,
+    "bio": "Agender-leaning. I play games for the plot. Can't stop learning: currently French, Japanese, AI, genetics.\nAKA Lachlan, Newtra.",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
     "message_id": "1585200540621602916",
     "server": "Yannic Kilcher",
     "channel": "general",
