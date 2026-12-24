@@ -1,5 +1,32 @@
 [
   {
+    "message_id": "1585680508237520946",
+    "server": "Yannic Kilcher",
+    "channel": "general",
+    "author": "BinarySplit",
+    "author_id": "122845995045224450",
+    "username": "binarysplit",
+    "content": "I do wonder how much of the recent findings are from finding the right axes of \"mental capacity\" scaling to connect all the dots, vs novel insight.\n[This paper](https://arxiv.org/abs/2509.25073) looked at how different positional encodings affected how many variables, operations, loop cycles, etc. a transformer could track when it was trained to do a step-by-step execution of code. Though only trained on 5-10 variables, most of these simple transformers could extrapolate to 50 variables. In comparison, most humans have an active memory that typically holds fewer than 10 \"items\".\nMakes me wonder how many of the non-headline proofs come from being truly innovative, vs just reliably performing some dumb manipulations over equations so complex that humans can't hold them in their heads.",
+    "keywords": [
+      "manipulation"
+    ],
+    "categories": [
+      "robotics"
+    ],
+    "is_high_priority": true,
+    "jump_url": "https://discord.com/channels/714501525455634453/986699377257119794/1585680508237520946",
+    "timestamp": "2026-12-24T15:28:13.683000+00:00",
+    "github": null,
+    "twitter": null,
+    "linkedin": null,
+    "website": null,
+    "bio": "Agender-leaning. I play games for the plot. Can't stop learning: currently French, Japanese, AI, genetics.\nAKA Lachlan, Newtra.",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
     "message_id": "1585649244906332285",
     "server": "Yannic Kilcher",
     "channel": "general",
