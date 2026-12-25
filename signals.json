@@ -1,5 +1,32 @@
 [
   {
+    "message_id": "1585952303477821481",
+    "server": "Yannic Kilcher",
+    "channel": "general",
+    "author": "gamingguy",
+    "author_id": "1553060138024173689",
+    "username": "gamingguy0756",
+    "content": "I'm looking for people who would be interested in helping me with AI research and development. I'm working on alternative neural network architectures, HDC, p-adic neural networks, hierarchical reasoning and world models. I'd love to have more people collaborating, experimenting with ideas, building prototypes and testing them. If you're interested in contributing, feel free to reach out. I'd really appreciate the help!",
+    "keywords": [
+      "prototype"
+    ],
+    "categories": [
+      "project_showcase"
+    ],
+    "is_high_priority": false,
+    "jump_url": "https://discord.com/channels/714501525455634453/986699377257119794/1585952303477821481",
+    "timestamp": "2026-12-25T09:28:14.718000+00:00",
+    "github": null,
+    "twitter": null,
+    "linkedin": null,
+    "website": null,
+    "bio": "",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
     "message_id": "1585680508237520946",
     "server": "Yannic Kilcher",
     "channel": "general",
