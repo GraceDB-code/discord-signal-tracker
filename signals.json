@@ -1,5 +1,32 @@
 [
   {
+    "message_id": "1586034472367816887",
+    "server": "Yannic Kilcher",
+    "channel": "general",
+    "author": "Marius Dragus",
+    "author_id": "1551191467266146479",
+    "username": "mdragus",
+    "content": "Hi all, I was wondering if people would be interested in trying to get out the best perplexity during pretraining for a 6h training run on a specifi type of GPU (let's say a B300 for 6h) just for fun. I've been playing around with this kind of task for a bit and it's been incredibly fun, but I think having a community around it would be even more fun. First off the basics: this would be for fun, not profit. We would publish what we find as a blog, not a paper (unless someone really wants to write a paper), the way it would work is we share a github project with all the possible optimizations we want (e.g. recursive transformer, muon instead of adam etc.) we all try our darnest to come up with some optimization, then 1 time per week for 4 weeks we run 4 6h runs on B300 (should be around 1k CHF, I'm willing to pay for that if we don't want to all chip in). The 4 configurations have to be decided on by the group, we will come up with a system for that. We would need to define all the trai",
+    "keywords": [
+      "training run"
+    ],
+    "categories": [
+      "ai_infrastructure"
+    ],
+    "is_high_priority": false,
+    "jump_url": "https://discord.com/channels/714501525455634453/986699377257119794/1586034472367816887",
+    "timestamp": "2026-12-25T14:54:45.308000+00:00",
+    "github": null,
+    "twitter": null,
+    "linkedin": null,
+    "website": null,
+    "bio": "",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
     "message_id": "1585952303477821481",
     "server": "Yannic Kilcher",
     "channel": "general",
