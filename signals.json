@@ -1,5 +1,32 @@
 [
   {
+    "message_id": "1586619000526217291",
+    "server": "MLOps (@chipro)",
+    "channel": "introductions",
+    "author": "Ritwij Aryan Parmar",
+    "author_id": "783597636434788364",
+    "username": "ritwijar",
+    "content": "Hey, I’m Ritwij. I recently finished my MS at the University at Buffalo. I’ve been working on inference benchmarking and contributed to NVIDIA Dynamo. One thing I built into L4Flow is a check that rejects a cheaper serving configuration if it misses the latency target. I’m looking for my first full-time ML systems role and would love to hear how others here decide when a change is worth shipping.",
+    "keywords": [
+      "i built"
+    ],
+    "categories": [
+      "founder_activity"
+    ],
+    "is_high_priority": true,
+    "jump_url": "https://discord.com/channels/814557108065534033/815219607106224150/1586619000526217291",
+    "timestamp": "2026-12-27T05:37:27.681000+00:00",
+    "github": null,
+    "twitter": null,
+    "linkedin": null,
+    "website": null,
+    "bio": "",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
     "message_id": "1586304474966794373",
     "server": "Yannic Kilcher",
     "channel": "events",
