@@ -1,5 +1,32 @@
 [
   {
+    "message_id": "1587095694152433704",
+    "server": "Yannic Kilcher",
+    "channel": "ml-news-suggestions",
+    "author": "BinarySplit",
+    "author_id": "122845995045224450",
+    "username": "binarysplit",
+    "content": "Claude Desktop quietly shipped an encrypted binary that could be remotely activated to fingerprint the machine it was running on.\nhttps://x.com/addyosmani/status/2137276318526148657\n(Linking Anthropic's reply because the original is Chinese and embeds don't auto-translate)",
+    "keywords": [
+      "shipped"
+    ],
+    "categories": [
+      "founder_activity"
+    ],
+    "is_high_priority": true,
+    "jump_url": "https://discord.com/channels/714501525455634453/853983317044756510/1587095694152433704",
+    "timestamp": "2026-12-28T13:11:40.298000+00:00",
+    "github": null,
+    "twitter": "https://x.com/addyosmani/status/2137276318526148657",
+    "linkedin": null,
+    "website": null,
+    "bio": "Agender-leaning. I play games for the plot. Can't stop learning: currently French, Japanese, AI, genetics.\nAKA Lachlan, Newtra.",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
     "message_id": "1586619000526217291",
     "server": "MLOps (@chipro)",
     "channel": "introductions",
