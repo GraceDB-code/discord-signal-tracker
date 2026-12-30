@@ -1,5 +1,32 @@
 [
   {
+    "message_id": "1587869667769454604",
+    "server": "Yannic Kilcher",
+    "channel": "general",
+    "author": "BinarySplit",
+    "author_id": "122845995045224450",
+    "username": "binarysplit",
+    "content": "The pretraining : fine-tuning split can be a nightmare in biology models. IIRC, the protein folding model RFDiffusion3 found that longer training improves the folded shapes, but for the fine-tuned task of assessing a synthetic protein's structural viability, the longer-pretrained model regressed significantly.",
+    "keywords": [
+      "fine-tuning"
+    ],
+    "categories": [
+      "ai_infrastructure"
+    ],
+    "is_high_priority": false,
+    "jump_url": "https://discord.com/channels/714501525455634453/986699377257119794/1587869667769454604",
+    "timestamp": "2026-12-30T16:27:09.988000+00:00",
+    "github": null,
+    "twitter": null,
+    "linkedin": null,
+    "website": null,
+    "bio": "Agender-leaning. I play games for the plot. Can't stop learning: currently French, Japanese, AI, genetics.\nAKA Lachlan, Newtra.",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
     "message_id": "1587792564378148947",
     "server": "Yannic Kilcher",
     "channel": "general",
