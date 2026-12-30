@@ -1,5 +1,32 @@
 [
   {
+    "message_id": "1587792564378148947",
+    "server": "Yannic Kilcher",
+    "channel": "general",
+    "author": "sunstar",
+    "author_id": "1009539147003854918",
+    "username": "sunstarkk",
+    "content": "Olmo is your best bet they have almost everything in their stack open sourced",
+    "keywords": [
+      "open sourced"
+    ],
+    "categories": [
+      "project_showcase"
+    ],
+    "is_high_priority": false,
+    "jump_url": "https://discord.com/channels/714501525455634453/986699377257119794/1587792564378148947",
+    "timestamp": "2026-12-30T11:20:47.107000+00:00",
+    "github": null,
+    "twitter": null,
+    "linkedin": null,
+    "website": null,
+    "bio": "Relax, I’ve got everything under control! Actually... I lost the control two minutes ago, but we’re going down in style :P",
+    "shared_links": [],
+    "australian_connection": false,
+    "au_confidence": null,
+    "au_signals": []
+  },
+  {
     "message_id": "1587095694152433704",
     "server": "Yannic Kilcher",
     "channel": "ml-news-suggestions",
